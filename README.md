@@ -1,23 +1,23 @@
-# Oentrix Intelligence
+# Oentrix Pay
 
-Oentrix Intelligence — AI tool by Oentrix.
+Oentrix Pay website.
 
 ## About
 
-The live site presents Oentrix Intelligence as an intelligent AI workspace with a chat interface. Visitors can start a new chat, ask questions, attach an image or use voice controls, and the homepage links to login and registration for saving projects and history.
+The live site presents Oentrix Pay as an automated payment gateway for simplifying payment management. Its homepage describes secure payment processing, automation-ready APIs, invoice generation, billing management and support for mobile banking, bank transfer and other payment options.
 
 ## Features / Services
 
-- AI chat workspace with a new chat option
-- Ask questions or ask to create a photo from the message box
-- Image attachment in the chat interface
-- Voice chat mode and voice input controls
-- New project creation
-- Login and registration for saving projects, search and history
+- Integrated MFS API and seamless integration described on the homepage
+- Automation for direct payments to a personal account
+- Invoice generator for payment links and invoices
+- Billing management and transaction monitoring
+- Multiple payment options including mobile banking and bank transfer
+- Real-time processing, high security, analytics and auto verification
 
 ## Website
 
-[https://intelligence.oentrix.com](https://intelligence.oentrix.com)
+[https://pay.oentrix.com](https://pay.oentrix.com)
 
 ## Repository structure
 
